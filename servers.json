@@ -2,7 +2,7 @@
   "servers": [
         {
       "name": "Lil Verifier",
-      "address": "https://ani.sidestore.io",
+      "address": "https://pixelani.onrender.com/",
       "kind": 2
     },
     {
